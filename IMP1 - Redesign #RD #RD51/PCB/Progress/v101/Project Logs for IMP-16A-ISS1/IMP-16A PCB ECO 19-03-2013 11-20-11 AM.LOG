@@ -1,0 +1,5 @@
+Added Pin To Net: NetName=XLRNEG_1 Pin=T1-8
+Added Pin To Net: NetName=XLRNEG_1 Pin=T2-8
+Added Pin To Net: NetName=XLRNEG_1 Pin=XLR3F1-3
+Added Pin To Net: NetName=XLRNEG_1 Pin=XLR3M1-3
+Added Net: Name=XLRNEG_1

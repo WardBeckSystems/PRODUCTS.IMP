@@ -1,0 +1,5 @@
+Change Net Name : Old Net Name=NetBNC1_3 New Net Name=BNC1 IN
+Change Net Name : Old Net Name=NetBNC2_3 New Net Name=BNC2 IN
+Change Rule Scope 1 : Old Scope=InNet('NetBNC1_3') New Scope=InNet('BNC1 IN')
+Change Rule Scope 1 : Old Scope=InNet('NetBNC1_3') New Scope=InNet('BNC1 IN')
+Change Rule Scope 1 : Old Scope=InNet('NetBNC2_3') New Scope=InNet('BNC2 IN')

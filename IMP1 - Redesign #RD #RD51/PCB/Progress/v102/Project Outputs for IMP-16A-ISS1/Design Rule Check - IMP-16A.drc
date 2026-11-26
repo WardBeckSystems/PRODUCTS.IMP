@@ -1,0 +1,1065 @@
+Protel Design System Design Rule Check
+PCB File : H:\Engineering\RD\RD51-IMP1Redesign\PCB\IMP-16A.PcbDoc
+Date     : 26/03/2013
+Time     : 4:36:48 PM
+
+ERROR : More than 500 violations detected, DRC was stopped
+
+Processing Rule : Minimum Annular Ring (Minimum=8mil) (All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=5mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=7mil) (Max=27mil) (Preferred=10mil) (All)
+Rule Violations :0
+
+Processing Rule : Routing Via (MinHoleWidth=28mil) (MaxHoleWidth=28mil) (PreferredHoleWidth=28mil) (MinWidth=50mil) (MaxWidth=50mil) (PreferedWidth=50mil) (All)
+Rule Violations :0
+
+Processing Rule : Testpoint Usage (Valid =Required, Allow multiple per net=No) (All)
+Rule Violations :0
+
+Processing Rule : Testpoint Style (Under Component=Yes) (All)
+Rule Violations :0
+
+Processing Rule : Component Clearance Constraint ( Horizontal Gap = 10mil, Vertical Gap = 10mil ) (All),(All) 
+   Violation between SMT Small Component Designator1-Comment (15045.035mil,7125.88mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (15045.035mil,7125.88mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14960.035mil,7170.88mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14960.035mil,7170.88mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14907.535mil,7165.88mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14907.535mil,7165.88mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14910.035mil,7205.88mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14910.035mil,7205.88mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14951.603mil,6828.967mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14951.603mil,6828.967mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14866.603mil,6873.967mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14866.603mil,6873.967mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14814.103mil,6868.967mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14814.103mil,6868.967mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14816.603mil,6908.967mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14816.603mil,6908.967mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13887.861mil,6583.157mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13887.861mil,6583.157mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13802.861mil,6628.157mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13802.861mil,6628.157mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13736.279mil,6611.796mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13750.361mil,6623.157mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13736.279mil,6611.796mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13750.361mil,6623.157mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13750.361mil,6623.157mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13750.361mil,6623.157mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13752.861mil,6663.157mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13752.861mil,6663.157mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13794.428mil,6286.244mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13794.428mil,6286.244mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13709.428mil,6331.244mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13709.428mil,6331.244mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13642.846mil,6314.883mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13656.928mil,6326.244mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13642.846mil,6314.883mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13656.928mil,6326.244mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13656.928mil,6326.244mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13656.928mil,6326.244mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13659.428mil,6366.244mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13659.428mil,6366.244mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13736.279mil,6611.796mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13736.279mil,6611.796mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13750.361mil,6623.157mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13736.279mil,6611.796mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13651.279mil,6656.796mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13651.279mil,6656.796mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13598.779mil,6651.796mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13598.779mil,6651.796mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13601.279mil,6691.796mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13601.279mil,6691.796mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13619.878mil,6701.771mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13601.279mil,6691.796mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13619.878mil,6701.771mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13601.279mil,6691.796mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13642.846mil,6314.883mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13642.846mil,6314.883mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13656.928mil,6326.244mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13642.846mil,6314.883mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13557.846mil,6359.883mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13557.846mil,6359.883mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13505.346mil,6354.883mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13505.346mil,6354.883mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13507.846mil,6394.883mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13507.846mil,6394.883mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13526.446mil,6404.858mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13507.846mil,6394.883mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13526.446mil,6404.858mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13507.846mil,6394.883mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12579.105mil,6069.074mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12579.105mil,6069.074mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12494.105mil,6114.074mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12494.105mil,6114.074mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12441.605mil,6109.074mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12441.605mil,6109.074mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12444.105mil,6149.074mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12444.105mil,6149.074mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12462.704mil,6159.048mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12444.105mil,6149.074mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12462.704mil,6159.048mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12444.105mil,6149.074mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12485.673mil,5772.161mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12485.673mil,5772.161mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12400.673mil,5817.161mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12400.673mil,5817.161mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12348.173mil,5812.161mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12348.173mil,5812.161mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12350.673mil,5852.161mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12350.673mil,5852.161mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12369.272mil,5862.136mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12350.673mil,5852.161mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12369.272mil,5862.136mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12350.673mil,5852.161mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13068.558mil,6939.49mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13068.558mil,6939.49mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12983.558mil,6984.49mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12983.558mil,6984.49mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12931.058mil,6979.49mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12931.058mil,6979.49mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12933.558mil,7019.49mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12933.558mil,7019.49mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12975.126mil,6642.577mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12975.126mil,6642.577mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12890.126mil,6687.577mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12890.126mil,6687.577mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12837.626mil,6682.577mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12837.626mil,6682.577mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12840.126mil,6722.577mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12840.126mil,6722.577mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13023.499mil,7041.907mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13023.499mil,7041.907mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12938.499mil,7086.907mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12938.499mil,7086.907mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12885.999mil,7081.907mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12885.999mil,7081.907mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12888.499mil,7121.907mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12888.499mil,7121.907mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12930.067mil,6744.994mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12930.067mil,6744.994mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12845.067mil,6789.994mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12845.067mil,6789.994mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12792.567mil,6784.994mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12792.567mil,6784.994mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12795.067mil,6824.994mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12795.067mil,6824.994mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11866.325mil,6499.184mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11866.325mil,6499.184mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11781.325mil,6544.184mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11781.325mil,6544.184mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11714.743mil,6527.824mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11728.825mil,6539.184mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11714.743mil,6527.824mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11728.825mil,6539.184mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11728.825mil,6539.184mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11728.825mil,6539.184mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11731.325mil,6579.184mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11731.325mil,6579.184mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11772.893mil,6202.271mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11772.893mil,6202.271mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11687.893mil,6247.271mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11687.893mil,6247.271mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11621.311mil,6230.911mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11635.393mil,6242.271mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11621.311mil,6230.911mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11635.393mil,6242.271mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11635.393mil,6242.271mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11635.393mil,6242.271mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11637.893mil,6282.271mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11637.893mil,6282.271mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11714.743mil,6527.824mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11714.743mil,6527.824mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11728.825mil,6539.184mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11714.743mil,6527.824mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11629.743mil,6572.824mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11629.743mil,6572.824mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11577.243mil,6567.824mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11577.243mil,6567.824mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11593.402mil,6550.381mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11577.243mil,6567.824mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11593.402mil,6550.381mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11577.243mil,6567.824mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11579.743mil,6607.824mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11579.743mil,6607.824mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11598.343mil,6617.798mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11579.743mil,6607.824mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11598.343mil,6617.798mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11579.743mil,6607.824mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11621.311mil,6230.911mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11621.311mil,6230.911mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11635.393mil,6242.271mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11621.311mil,6230.911mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11536.311mil,6275.911mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11536.311mil,6275.911mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11499.969mil,6253.468mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11483.811mil,6270.911mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11499.969mil,6253.468mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11483.811mil,6270.911mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11483.811mil,6270.911mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11483.811mil,6270.911mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11486.311mil,6310.911mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11486.311mil,6310.911mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11504.91mil,6320.886mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11486.311mil,6310.911mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11504.91mil,6320.886mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11486.311mil,6310.911mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10557.569mil,5985.101mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10557.569mil,5985.101mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10472.569mil,6030.101mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10472.569mil,6030.101mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10420.069mil,6025.101mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10420.069mil,6025.101mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10422.569mil,6065.101mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10422.569mil,6065.101mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10441.169mil,6075.076mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10422.569mil,6065.101mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10441.169mil,6075.076mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10422.569mil,6065.101mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10464.137mil,5688.188mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10464.137mil,5688.188mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10379.137mil,5733.188mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10379.137mil,5733.188mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10326.637mil,5728.188mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10326.637mil,5728.188mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10329.137mil,5768.188mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10329.137mil,5768.188mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10347.736mil,5778.163mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10329.137mil,5768.188mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10347.736mil,5778.163mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10329.137mil,5768.188mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13704.878mil,6656.771mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13704.878mil,6656.771mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13601.279mil,6691.796mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13619.878mil,6701.771mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13619.878mil,6701.771mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13619.878mil,6701.771mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13567.378mil,6696.771mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13567.378mil,6696.771mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13569.878mil,6736.771mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13569.878mil,6736.771mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13611.446mil,6359.858mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13611.446mil,6359.858mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13507.846mil,6394.883mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13526.446mil,6404.858mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13526.446mil,6404.858mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13526.446mil,6404.858mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13473.946mil,6399.858mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13473.946mil,6399.858mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13476.446mil,6439.858mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13476.446mil,6439.858mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12547.704mil,6114.048mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12547.704mil,6114.048mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12444.105mil,6149.074mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12462.704mil,6159.048mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12462.704mil,6159.048mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12462.704mil,6159.048mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12396.122mil,6142.688mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12410.204mil,6154.048mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12396.122mil,6142.688mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12410.204mil,6154.048mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12410.204mil,6154.048mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12410.204mil,6154.048mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12412.704mil,6194.048mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12412.704mil,6194.048mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12454.272mil,5817.136mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12454.272mil,5817.136mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12350.673mil,5852.161mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12369.272mil,5862.136mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12369.272mil,5862.136mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12369.272mil,5862.136mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12302.69mil,5845.775mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12316.772mil,5857.136mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12302.69mil,5845.775mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12316.772mil,5857.136mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12316.772mil,5857.136mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12316.772mil,5857.136mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12319.272mil,5897.136mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12319.272mil,5897.136mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12396.122mil,6142.688mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12396.122mil,6142.688mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12410.204mil,6154.048mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12396.122mil,6142.688mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12311.122mil,6187.688mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12311.122mil,6187.688mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12258.622mil,6182.688mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12258.622mil,6182.688mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12261.122mil,6222.688mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12261.122mil,6222.688mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12302.69mil,5845.775mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12302.69mil,5845.775mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12316.772mil,5857.136mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12302.69mil,5845.775mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12217.69mil,5890.775mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12217.69mil,5890.775mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12165.19mil,5885.775mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12165.19mil,5885.775mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12167.69mil,5925.775mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12167.69mil,5925.775mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11235.422mil,5591.773mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11238.948mil,5599.965mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11235.422mil,5591.773mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11238.948mil,5599.965mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11238.948mil,5599.965mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11238.948mil,5599.965mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11153.948mil,5644.965mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11153.948mil,5644.965mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11101.448mil,5639.965mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11101.448mil,5639.965mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11103.948mil,5679.965mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11103.948mil,5679.965mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11145.516mil,5303.052mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11145.516mil,5303.052mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11060.516mil,5348.052mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11060.516mil,5348.052mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11008.016mil,5343.052mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11008.016mil,5343.052mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11010.516mil,5383.052mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11010.516mil,5383.052mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11728.402mil,6470.381mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11728.402mil,6470.381mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11643.402mil,6515.381mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11643.402mil,6515.381mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11590.902mil,6510.381mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11590.902mil,6510.381mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11577.243mil,6567.824mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11593.402mil,6550.381mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11593.402mil,6550.381mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11593.402mil,6550.381mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11634.969mil,6173.468mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11634.969mil,6173.468mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11549.969mil,6218.468mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11549.969mil,6218.468mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11497.469mil,6213.468mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11497.469mil,6213.468mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11499.969mil,6253.468mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11499.969mil,6253.468mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11483.811mil,6270.911mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11499.969mil,6253.468mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11683.343mil,6572.798mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11683.343mil,6572.798mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11579.743mil,6607.824mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11598.343mil,6617.798mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11598.343mil,6617.798mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11598.343mil,6617.798mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11545.843mil,6612.798mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11545.843mil,6612.798mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11548.343mil,6652.798mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11548.343mil,6652.798mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11589.91mil,6275.886mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11589.91mil,6275.886mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11486.311mil,6310.911mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11504.91mil,6320.886mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11504.91mil,6320.886mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11504.91mil,6320.886mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11452.41mil,6315.886mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11452.41mil,6315.886mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11454.91mil,6355.886mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11454.91mil,6355.886mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10526.169mil,6030.076mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10526.169mil,6030.076mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10422.569mil,6065.101mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10441.169mil,6075.076mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10441.169mil,6075.076mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10441.169mil,6075.076mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10374.586mil,6058.715mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10388.669mil,6070.076mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10374.586mil,6058.715mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10388.669mil,6070.076mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10388.669mil,6070.076mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10388.669mil,6070.076mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10391.169mil,6110.076mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10391.169mil,6110.076mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10432.736mil,5733.163mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10432.736mil,5733.163mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10329.137mil,5768.188mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10347.736mil,5778.163mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10347.736mil,5778.163mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10347.736mil,5778.163mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10281.154mil,5761.802mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10295.236mil,5773.163mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10281.154mil,5761.802mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10295.236mil,5773.163mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10295.236mil,5773.163mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10295.236mil,5773.163mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10297.736mil,5813.163mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10297.736mil,5813.163mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10374.586mil,6058.715mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10374.586mil,6058.715mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10388.669mil,6070.076mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10374.586mil,6058.715mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10289.586mil,6103.715mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10289.586mil,6103.715mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10237.086mil,6098.715mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10237.086mil,6098.715mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10239.586mil,6138.715mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10239.586mil,6138.715mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10281.154mil,5761.802mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10281.154mil,5761.802mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10295.236mil,5773.163mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10281.154mil,5761.802mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10196.154mil,5806.802mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10196.154mil,5806.802mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10143.654mil,5801.802mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10143.654mil,5801.802mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10146.154mil,5841.802mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10146.154mil,5841.802mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (9217.413mil,5515.993mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (9217.413mil,5515.993mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (9132.413mil,5560.993mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (9132.413mil,5560.993mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (9079.913mil,5555.993mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (9079.913mil,5555.993mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (9082.413mil,5595.993mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (9082.413mil,5595.993mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (9123.98mil,5219.08mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (9123.98mil,5219.08mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (9038.98mil,5264.08mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (9038.98mil,5264.08mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (8986.48mil,5259.08mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (8986.48mil,5259.08mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (8988.98mil,5299.08mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (8988.98mil,5299.08mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13767.073mil,6163.985mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13767.073mil,6163.985mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13682.073mil,6208.985mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13682.073mil,6208.985mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13629.573mil,6203.985mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13629.573mil,6203.985mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13632.073mil,6243.985mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13632.073mil,6243.985mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13671.937mil,5856.437mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13673.641mil,5867.072mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13671.937mil,5856.437mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13673.641mil,5867.072mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13673.641mil,5867.072mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13673.641mil,5867.072mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13588.641mil,5912.072mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13588.641mil,5912.072mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13536.141mil,5907.072mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13536.141mil,5907.072mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13538.641mil,5947.072mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13538.641mil,5947.072mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12609.899mil,5621.262mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12609.899mil,5621.262mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12524.899mil,5666.262mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12524.899mil,5666.262mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12458.317mil,5649.902mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12472.399mil,5661.262mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12458.317mil,5649.902mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12472.399mil,5661.262mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12472.399mil,5661.262mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12472.399mil,5661.262mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12474.899mil,5701.262mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12474.899mil,5701.262mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12516.467mil,5324.35mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12516.467mil,5324.35mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12431.467mil,5369.35mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12431.467mil,5369.35mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12364.885mil,5352.989mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12378.967mil,5364.35mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12364.885mil,5352.989mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12378.967mil,5364.35mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12378.967mil,5364.35mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12378.967mil,5364.35mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12381.467mil,5404.35mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12381.467mil,5404.35mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12458.317mil,5649.902mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12458.317mil,5649.902mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12472.399mil,5661.262mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12458.317mil,5649.902mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12373.317mil,5694.902mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12373.317mil,5694.902mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12320.817mil,5689.902mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12320.817mil,5689.902mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12323.317mil,5729.902mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12323.317mil,5729.902mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12363.181mil,5342.354mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12364.885mil,5352.989mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12363.181mil,5342.354mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12364.885mil,5352.989mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12364.885mil,5352.989mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12364.885mil,5352.989mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12378.967mil,5364.35mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12364.885mil,5352.989mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12279.281mil,5382.329mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12279.885mil,5397.989mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12279.281mil,5382.329mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12279.885mil,5397.989mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12279.885mil,5397.989mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12279.885mil,5397.989mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12227.385mil,5392.989mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12227.385mil,5392.989mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12229.885mil,5432.989mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12229.885mil,5432.989mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11301.143mil,5107.179mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11301.143mil,5107.179mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11216.143mil,5152.179mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11216.143mil,5152.179mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11163.643mil,5147.179mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11163.643mil,5147.179mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11166.143mil,5187.179mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11166.143mil,5187.179mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11207.711mil,4810.266mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11207.711mil,4810.266mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11122.711mil,4855.266mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11122.711mil,4855.266mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11070.211mil,4850.266mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11070.211mil,4850.266mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11072.711mil,4890.266mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11072.711mil,4890.266mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11790.597mil,5977.595mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11790.597mil,5977.595mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11705.597mil,6022.595mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11705.597mil,6022.595mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11653.097mil,6017.595mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11653.097mil,6017.595mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11655.597mil,6057.595mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11655.597mil,6057.595mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11697.165mil,5680.682mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11697.165mil,5680.682mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11612.165mil,5725.682mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11612.165mil,5725.682mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11559.665mil,5720.682mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11559.665mil,5720.682mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11562.165mil,5760.682mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11562.165mil,5760.682mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11745.538mil,6080.012mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11745.538mil,6080.012mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11660.538mil,6125.012mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11660.538mil,6125.012mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11608.038mil,6120.012mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11608.038mil,6120.012mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11610.538mil,6160.012mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11610.538mil,6160.012mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11650.402mil,5772.465mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11652.105mil,5783.1mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11650.402mil,5772.465mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11652.105mil,5783.1mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11652.105mil,5783.1mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11652.105mil,5783.1mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11567.105mil,5828.1mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11567.105mil,5828.1mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11514.605mil,5823.1mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11514.605mil,5823.1mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11517.105mil,5863.1mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11517.105mil,5863.1mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10588.364mil,5537.29mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10588.364mil,5537.29mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10503.364mil,5582.29mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10503.364mil,5582.29mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10436.782mil,5565.929mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10450.864mil,5577.29mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10436.782mil,5565.929mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10450.864mil,5577.29mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10450.864mil,5577.29mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10450.864mil,5577.29mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10453.364mil,5617.29mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10453.364mil,5617.29mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10494.932mil,5240.377mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10494.932mil,5240.377mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10409.932mil,5285.377mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10409.932mil,5285.377mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10343.35mil,5269.016mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10357.432mil,5280.377mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10343.35mil,5269.016mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10357.432mil,5280.377mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10357.432mil,5280.377mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10357.432mil,5280.377mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10359.932mil,5320.377mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10359.932mil,5320.377mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10436.782mil,5565.929mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10436.782mil,5565.929mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10450.864mil,5577.29mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10436.782mil,5565.929mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10351.782mil,5610.929mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10351.782mil,5610.929mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10299.282mil,5605.929mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10299.282mil,5605.929mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10301.782mil,5645.929mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10301.782mil,5645.929mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10341.646mil,5258.381mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10343.35mil,5269.016mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10341.646mil,5258.381mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10343.35mil,5269.016mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10343.35mil,5269.016mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10343.35mil,5269.016mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10357.432mil,5280.377mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10343.35mil,5269.016mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10257.745mil,5298.356mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10258.35mil,5314.016mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10257.745mil,5298.356mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10258.35mil,5314.016mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10258.35mil,5314.016mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10258.35mil,5314.016mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10205.85mil,5309.016mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10205.85mil,5309.016mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10208.35mil,5349.016mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10208.35mil,5349.016mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (9279.608mil,5023.207mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (9279.608mil,5023.207mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (9194.608mil,5068.207mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (9194.608mil,5068.207mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (9142.108mil,5063.207mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (9142.108mil,5063.207mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (9144.608mil,5103.207mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (9144.608mil,5103.207mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (9186.176mil,4726.294mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (9186.176mil,4726.294mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (9101.176mil,4771.294mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (9101.176mil,4771.294mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (9048.676mil,4766.294mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (9048.676mil,4766.294mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (9051.176mil,4806.294mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (9051.176mil,4806.294mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14914.111mil,6354.16mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14914.111mil,6354.16mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14829.111mil,6399.16mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14829.111mil,6399.16mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14776.611mil,6394.16mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14776.611mil,6394.16mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14779.111mil,6434.16mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14779.111mil,6434.16mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14820.679mil,6057.247mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14820.679mil,6057.247mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14735.679mil,6102.247mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14735.679mil,6102.247mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14683.179mil,6097.247mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14683.179mil,6097.247mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (14685.679mil,6137.247mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (14685.679mil,6137.247mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13756.937mil,5811.437mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13756.937mil,5811.437mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13671.937mil,5856.437mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13671.937mil,5856.437mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13673.641mil,5867.072mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13671.937mil,5856.437mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13605.355mil,5840.077mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13619.437mil,5851.437mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13605.355mil,5840.077mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13619.437mil,5851.437mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13619.437mil,5851.437mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13619.437mil,5851.437mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13621.937mil,5891.437mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13621.937mil,5891.437mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13663.505mil,5514.525mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13663.505mil,5514.525mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13578.505mil,5559.525mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13578.505mil,5559.525mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13511.923mil,5543.164mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13526.005mil,5554.525mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13511.923mil,5543.164mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13526.005mil,5554.525mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13526.005mil,5554.525mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13526.005mil,5554.525mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13528.505mil,5594.525mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13528.505mil,5594.525mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13605.355mil,5840.077mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13605.355mil,5840.077mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13619.437mil,5851.437mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13605.355mil,5840.077mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13520.355mil,5885.077mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13520.355mil,5885.077mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13467.855mil,5880.077mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13467.855mil,5880.077mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13470.355mil,5920.077mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13470.355mil,5920.077mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13488.954mil,5930.051mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13470.355mil,5920.077mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13488.954mil,5930.051mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13470.355mil,5920.077mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13511.923mil,5543.164mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13511.923mil,5543.164mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13526.005mil,5554.525mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13511.923mil,5543.164mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13426.923mil,5588.164mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13426.923mil,5588.164mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13374.423mil,5583.164mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13374.423mil,5583.164mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13376.923mil,5623.164mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13376.923mil,5623.164mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13395.522mil,5633.139mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13376.923mil,5623.164mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13395.522mil,5633.139mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13376.923mil,5623.164mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12448.181mil,5297.354mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12448.181mil,5297.354mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12363.181mil,5342.354mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12363.181mil,5342.354mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12364.885mil,5352.989mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12363.181mil,5342.354mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12310.681mil,5337.354mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12310.681mil,5337.354mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12313.181mil,5377.354mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12313.181mil,5377.354mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12331.781mil,5387.329mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12313.181mil,5377.354mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12331.781mil,5387.329mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12313.181mil,5377.354mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12354.749mil,5000.441mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12354.749mil,5000.441mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12269.749mil,5045.441mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12269.749mil,5045.441mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12217.249mil,5040.441mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12217.249mil,5040.441mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12219.749mil,5080.441mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12219.749mil,5080.441mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12238.348mil,5090.416mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12219.749mil,5080.441mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12238.348mil,5090.416mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12219.749mil,5080.441mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12937.635mil,6167.77mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12937.635mil,6167.77mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12852.635mil,6212.77mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12852.635mil,6212.77mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12800.135mil,6207.77mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12800.135mil,6207.77mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12802.635mil,6247.77mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12802.635mil,6247.77mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12844.203mil,5870.857mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12844.203mil,5870.857mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12759.203mil,5915.857mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12759.203mil,5915.857mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12706.703mil,5910.857mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12706.703mil,5910.857mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12709.203mil,5950.857mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12709.203mil,5950.857mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12892.576mil,6270.187mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12892.576mil,6270.187mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12807.576mil,6315.187mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12807.576mil,6315.187mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12755.076mil,6310.187mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12755.076mil,6310.187mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12757.576mil,6350.187mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12757.576mil,6350.187mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12799.144mil,5973.275mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12799.144mil,5973.275mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12714.144mil,6018.275mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12714.144mil,6018.275mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12661.644mil,6013.275mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12661.644mil,6013.275mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12664.144mil,6053.275mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12664.144mil,6053.275mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11735.402mil,5727.465mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11735.402mil,5727.465mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11650.402mil,5772.465mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11650.402mil,5772.465mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11652.105mil,5783.1mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11650.402mil,5772.465mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11583.82mil,5756.104mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11597.902mil,5767.465mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11583.82mil,5756.104mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11597.902mil,5767.465mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11597.902mil,5767.465mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11597.902mil,5767.465mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11600.402mil,5807.465mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11600.402mil,5807.465mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11641.97mil,5430.552mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11641.97mil,5430.552mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11556.97mil,5475.552mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11556.97mil,5475.552mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11490.388mil,5459.191mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11504.47mil,5470.552mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11490.388mil,5459.191mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11504.47mil,5470.552mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11504.47mil,5470.552mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11504.47mil,5470.552mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11506.97mil,5510.552mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11506.97mil,5510.552mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11583.82mil,5756.104mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11583.82mil,5756.104mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11597.902mil,5767.465mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11583.82mil,5756.104mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11498.82mil,5801.104mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11498.82mil,5801.104mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11446.32mil,5796.104mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11446.32mil,5796.104mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11462.478mil,5778.662mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11446.32mil,5796.104mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11462.478mil,5778.662mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11446.32mil,5796.104mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11448.82mil,5836.104mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11448.82mil,5836.104mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11467.419mil,5846.079mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11448.82mil,5836.104mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11467.419mil,5846.079mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11448.82mil,5836.104mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11490.388mil,5459.191mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11490.388mil,5459.191mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11504.47mil,5470.552mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11490.388mil,5459.191mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11405.388mil,5504.191mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11405.388mil,5504.191mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11369.046mil,5481.749mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11352.888mil,5499.191mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11369.046mil,5481.749mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11352.888mil,5499.191mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11352.888mil,5499.191mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11352.888mil,5499.191mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11355.388mil,5539.191mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11355.388mil,5539.191mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11373.987mil,5549.166mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11355.388mil,5539.191mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11373.987mil,5549.166mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11355.388mil,5539.191mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10426.646mil,5213.381mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10426.646mil,5213.381mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10341.646mil,5258.381mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10341.646mil,5258.381mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10343.35mil,5269.016mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10341.646mil,5258.381mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10289.146mil,5253.381mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10289.146mil,5253.381mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10291.646mil,5293.381mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10291.646mil,5293.381mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10310.245mil,5303.356mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10291.646mil,5293.381mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10310.245mil,5303.356mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10291.646mil,5293.381mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10333.214mil,4916.469mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10333.214mil,4916.469mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10248.214mil,4961.469mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10248.214mil,4961.469mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10195.714mil,4956.469mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10195.714mil,4956.469mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10198.214mil,4996.469mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10198.214mil,4996.469mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10216.813mil,5006.443mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10198.214mil,4996.469mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10216.813mil,5006.443mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10198.214mil,4996.469mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13573.954mil,5885.051mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13573.954mil,5885.051mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13470.355mil,5920.077mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13488.954mil,5930.051mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13488.954mil,5930.051mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13488.954mil,5930.051mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13436.454mil,5925.051mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13436.454mil,5925.051mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13438.954mil,5965.051mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13438.954mil,5965.051mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13480.522mil,5588.139mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13480.522mil,5588.139mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13376.923mil,5623.164mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13395.522mil,5633.139mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13395.522mil,5633.139mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13395.522mil,5633.139mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13343.022mil,5628.139mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13343.022mil,5628.139mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (13345.522mil,5668.139mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (13345.522mil,5668.139mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12416.781mil,5342.329mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12416.781mil,5342.329mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12313.181mil,5377.354mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12331.781mil,5387.329mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12331.781mil,5387.329mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12331.781mil,5387.329mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12265.198mil,5370.968mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12279.281mil,5382.329mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12265.198mil,5370.968mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12279.281mil,5382.329mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12279.281mil,5382.329mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12279.281mil,5382.329mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12279.885mil,5397.989mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12279.281mil,5382.329mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12281.781mil,5422.329mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12281.781mil,5422.329mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12323.348mil,5045.416mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12323.348mil,5045.416mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12219.749mil,5080.441mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12238.348mil,5090.416mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12238.348mil,5090.416mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12238.348mil,5090.416mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12171.766mil,5074.056mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12185.848mil,5085.416mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12171.766mil,5074.056mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12185.848mil,5085.416mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12185.848mil,5085.416mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12185.848mil,5085.416mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12188.348mil,5125.416mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12188.348mil,5125.416mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12265.198mil,5370.968mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12265.198mil,5370.968mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12279.281mil,5382.329mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12265.198mil,5370.968mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12180.198mil,5415.968mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12180.198mil,5415.968mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12127.698mil,5410.968mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12127.698mil,5410.968mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12130.198mil,5450.968mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12130.198mil,5450.968mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12171.766mil,5074.056mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12171.766mil,5074.056mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12185.848mil,5085.416mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12171.766mil,5074.056mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12086.766mil,5119.056mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12086.766mil,5119.056mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12027.369mil,5113.181mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12034.266mil,5114.056mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12027.369mil,5113.181mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12034.266mil,5114.056mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12034.266mil,5114.056mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12034.266mil,5114.056mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (12036.766mil,5154.056mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (12036.766mil,5154.056mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11108.024mil,4828.246mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11108.024mil,4828.246mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11023.024mil,4873.246mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11023.024mil,4873.246mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10970.524mil,4868.246mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10970.524mil,4868.246mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10973.024mil,4908.246mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10973.024mil,4908.246mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11014.592mil,4531.333mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11014.592mil,4531.333mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10929.592mil,4576.333mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10929.592mil,4576.333mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10870.195mil,4570.459mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10877.092mil,4571.333mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10870.195mil,4570.459mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10877.092mil,4571.333mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10877.092mil,4571.333mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10877.092mil,4571.333mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (10879.592mil,4611.333mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (10879.592mil,4611.333mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11597.478mil,5698.662mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11597.478mil,5698.662mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11512.478mil,5743.662mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11512.478mil,5743.662mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11459.978mil,5738.662mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11459.978mil,5738.662mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11446.32mil,5796.104mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11462.478mil,5778.662mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11462.478mil,5778.662mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11462.478mil,5778.662mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11504.046mil,5401.749mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11504.046mil,5401.749mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11419.046mil,5446.749mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11419.046mil,5446.749mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11366.546mil,5441.749mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11366.546mil,5441.749mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11369.046mil,5481.749mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11369.046mil,5481.749mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11352.888mil,5499.191mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11369.046mil,5481.749mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11552.419mil,5801.079mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11552.419mil,5801.079mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11448.82mil,5836.104mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11467.419mil,5846.079mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11467.419mil,5846.079mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11467.419mil,5846.079mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11414.919mil,5841.079mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11414.919mil,5841.079mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11413.854mil,5843.686mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11414.919mil,5841.079mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11413.854mil,5843.686mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11414.919mil,5841.079mil) on Top Layer
+   Violation between SMT Small Component Designator1-Comment (11417.419mil,5881.079mil) on Top Layer and 
+                     SMT Small Component Designator1-Comment (11417.419mil,5881.079mil) on Top Layer
+Rule Violations :468
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+Processing Rule : Pads and Vias to follow the Drill pairs settings
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=15mil) (Max=100mil) (All)
+Rule Violations :0
+
+Processing Rule : Differential Pairs Uncoupled Length using the Gap Constraints (Min=10mil) (Max=10mil) (Preferred=10mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silkscreen Over Component Pads (Clearance=10mil) (All),(All)
+   Violation between Track (3535mil,3225mil)(3535mil,3295mil)  Top Overlay and 
+                     Pad C2-1(3565mil,3260mil)  Top Layer
+   Violation between Track (3535mil,3225mil)(3665mil,3225mil)  Top Overlay and 
+                     Pad C2-1(3565mil,3260mil)  Top Layer
+   Violation between Track (3535mil,3295mil)(3665mil,3295mil)  Top Overlay and 
+                     Pad C2-1(3565mil,3260mil)  Top Layer
+   Violation between Track (3665mil,3225mil)(3665mil,3295mil)  Top Overlay and 
+                     Pad C2-2(3635mil,3260mil)  Top Layer
+   Violation between Track (3535mil,3225mil)(3665mil,3225mil)  Top Overlay and 
+                     Pad C2-2(3635mil,3260mil)  Top Layer
+   Violation between Track (3535mil,3295mil)(3665mil,3295mil)  Top Overlay and 
+                     Pad C2-2(3635mil,3260mil)  Top Layer
+   Violation between Track (3525mil,3535mil)(3525mil,3605mil)  Top Overlay and 
+                     Pad R1-1(3555mil,3570mil)  Top Layer
+   Violation between Track (3525mil,3535mil)(3655mil,3535mil)  Top Overlay and 
+                     Pad R1-1(3555mil,3570mil)  Top Layer
+   Violation between Track (3525mil,3605mil)(3655mil,3605mil)  Top Overlay and 
+                     Pad R1-1(3555mil,3570mil)  Top Layer
+   Violation between Track (3655mil,3535mil)(3655mil,3605mil)  Top Overlay and 
+                     Pad R1-2(3625mil,3570mil)  Top Layer
+   Violation between Track (3525mil,3535mil)(3655mil,3535mil)  Top Overlay and 
+                     Pad R1-2(3625mil,3570mil)  Top Layer
+   Violation between Track (3525mil,3605mil)(3655mil,3605mil)  Top Overlay and 
+                     Pad R1-2(3625mil,3570mil)  Top Layer
+   Violation between Track (3495mil,3455mil)(3495mil,3525mil)  Top Overlay and 
+                     Pad R3-1(3525mil,3490mil)  Top Layer
+   Violation between Track (3495mil,3455mil)(3625mil,3455mil)  Top Overlay and 
+                     Pad R3-1(3525mil,3490mil)  Top Layer
+   Violation between Track (3495mil,3525mil)(3625mil,3525mil)  Top Overlay and 
+                     Pad R3-1(3525mil,3490mil)  Top Layer
+   Violation between Track (3625mil,3455mil)(3625mil,3525mil)  Top Overlay and 
+                     Pad R3-2(3595mil,3490mil)  Top Layer
+   Violation between Track (3495mil,3455mil)(3625mil,3455mil)  Top Overlay and 
+                     Pad R3-2(3595mil,3490mil)  Top Layer
+   Violation between Track (3495mil,3525mil)(3625mil,3525mil)  Top Overlay and 
+                     Pad R3-2(3595mil,3490mil)  Top Layer
+   Violation between Track (3355mil,3455mil)(3355mil,3525mil)  Top Overlay and 
+                     Pad R2-1(3385mil,3490mil)  Top Layer
+   Violation between Track (3355mil,3455mil)(3485mil,3455mil)  Top Overlay and 
+                     Pad R2-1(3385mil,3490mil)  Top Layer
+   Violation between Track (3355mil,3525mil)(3485mil,3525mil)  Top Overlay and 
+                     Pad R2-1(3385mil,3490mil)  Top Layer
+   Violation between Track (3485mil,3455mil)(3485mil,3525mil)  Top Overlay and 
+                     Pad R2-2(3455mil,3490mil)  Top Layer
+   Violation between Track (3355mil,3455mil)(3485mil,3455mil)  Top Overlay and 
+                     Pad R2-2(3455mil,3490mil)  Top Layer
+   Violation between Track (3355mil,3525mil)(3485mil,3525mil)  Top Overlay and 
+                     Pad R2-2(3455mil,3490mil)  Top Layer
+   Violation between Track (3275mil,3295mil)(3275mil,3365mil)  Top Overlay and 
+                     Pad R4-2(3305mil,3330mil)  Top Layer
+   Violation between Track (3275mil,3295mil)(3405mil,3295mil)  Top Overlay and 
+                     Pad R4-2(3305mil,3330mil)  Top Layer
+   Violation between Track (3275mil,3365mil)(3405mil,3365mil)  Top Overlay and 
+                     Pad R4-2(3305mil,3330mil)  Top Layer
+   Violation between Track (3405mil,3295mil)(3405mil,3365mil)  Top Overlay and 
+                     Pad R4-1(3375mil,3330mil)  Top Layer
+   Violation between Track (3275mil,3295mil)(3405mil,3295mil)  Top Overlay and 
+                     Pad R4-1(3375mil,3330mil)  Top Layer
+   Violation between Track (3275mil,3365mil)(3405mil,3365mil)  Top Overlay and 
+                     Pad R4-1(3375mil,3330mil)  Top Layer
+Rule Violations :30
+
+Processing Rule : Silk to Silk (Clearance=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+   Violation between Net Antennae: Arc (3490mil,3380mil)  Top Layer
+   Violation between Net Antennae: Arc (3490mil,3380mil)  Top Layer
+Rule Violations :2
+
+
+Violations Detected : 500
+Time Elapsed        : 00:00:01

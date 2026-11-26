@@ -1,0 +1,10 @@
+Added Component: Designator=BNC1(BNC-CE1G-CTP)
+Added Component: Designator=BNC2(BNC-CE1G-CTP)
+Added Pin To Net: NetName=BNC GND Pin=BNC1-1
+Added Pin To Net: NetName=BNC GND Pin=BNC1-2
+Added Pin To Net: NetName=NetBNC1_3 Pin=BNC1-3
+Added Pin To Net: NetName=BNC GND Pin=BNC2-1
+Added Pin To Net: NetName=BNC GND Pin=BNC2-2
+Added Pin To Net: NetName=NetBNC2_3 Pin=BNC2-3
+Added Member To Class: ClassName=IMP-16A Member=Component BNC1 BNC
+Added Member To Class: ClassName=IMP-16A Member=Component BNC2 BNC

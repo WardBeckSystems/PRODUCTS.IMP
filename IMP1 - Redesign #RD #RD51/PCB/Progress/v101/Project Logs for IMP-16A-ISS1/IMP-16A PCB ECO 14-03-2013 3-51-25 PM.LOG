@@ -1,0 +1,9 @@
+Added Component: Designator=R4(0805)
+Added Component: Designator=SJ1(SOLDERJUMPER-OFF)
+Added Pin To Net: NetName=NetR4_2 Pin=R4-1
+Added Pin To Net: NetName=BNC GND Pin=R4-2
+Added Pin To Net: NetName=NetR4_2 Pin=SJ1-1
+Added Pin To Net: NetName=NetR2_2 Pin=SJ1-2
+Change Net Name : Old Net Name=NetR4_2 New Net Name=NetR4_1
+Added Member To Class: ClassName=IMP-16A Member=Component R4 75R
+Added Member To Class: ClassName=IMP-16A Member=Component SJ1 Solder Jumper

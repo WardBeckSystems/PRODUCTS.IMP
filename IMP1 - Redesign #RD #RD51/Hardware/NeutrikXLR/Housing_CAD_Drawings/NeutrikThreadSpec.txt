@@ -1,0 +1,13 @@
+Yes, I know what he’s talking about.  It’s the distance from the crest of one thread to the next. Both the NC3MX and FX have a 1 mm pitch.
+ 
+On another note, I believe Neutrik makes the NC3FX and NC3MX in a “–WOB” version (without boot).  All that the NC3*X-WOB comes with is the insert, chuck and housing (no boot).  I’ll double check to confirm and will let you know.  Chances are that it’s a bit cheaper than the standard connector.  Other alternative for W-B to save is by taking the disassembled versions of the X series connectors.  Therefore, NC3FX-D and NC3MX-D.
+ 
+ 
+As I mentioned above, Neutrik does make the NC3FX and NC3MX without the boots (so only the housing, insert and chuck).  The SKUs are: NC3FX-WOB and NC3MX-WOB.  These are packaged in disassembled format and thus are only available in multiples of 100 each.  End column price is:
+ 
+NC3FX-WOB: $189.00 (box of 100)
+NC3MX-WOB: $167.00 (box of 100).
+ 
+I think this is along the lines of what Ward-Beck is looking for.
+ 
+E.
