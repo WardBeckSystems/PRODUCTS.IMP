@@ -1,0 +1,197 @@
+{
+ "source": "WBS-CUSTOM / Metal Shop catalogue",
+ "parts": [
+  {
+   "part": "IMP162013-M1",
+   "name": "16-Position BNC Panel",
+   "catalogue": "16 POSITION BNC CLAM",
+   "rohs": false,
+   "shop": "Metal Shop",
+   "product": "IMP162013"
+  },
+  {
+   "part": "IMP162013-M2",
+   "name": "16-Position XLR Panel",
+   "catalogue": "16 POSITION XLR CLAM",
+   "rohs": false,
+   "shop": "Metal Shop",
+   "product": "IMP162013"
+  },
+  {
+   "part": "IMP162013-M3",
+   "name": "IMP Panel Wing",
+   "catalogue": "IMP PANEL WING",
+   "rohs": false,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP162013"
+  },
+  {
+   "part": "IMP202013-M1",
+   "name": "20-Position BNC Panel",
+   "catalogue": "20 POSITION BNC CLAM",
+   "rohs": false,
+   "shop": "Metal Shop",
+   "product": "IMP202013"
+  },
+  {
+   "part": "IMP202013-M2",
+   "name": "20-Position Terminal Block Panel",
+   "catalogue": "20 POSITION Terminal Block CLAM",
+   "rohs": false,
+   "shop": "Metal Shop",
+   "product": "IMP202013"
+  },
+  {
+   "part": "IMPM01-3",
+   "name": "Ident Extrusion",
+   "catalogue": "IDENT EXTRUSION",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM01-4",
+   "name": "Ident Cover",
+   "catalogue": "IDENT COVER",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM03-EF",
+   "name": "IMP XLR Panel Evertz AESIMP-12F",
+   "catalogue": "IMP XLR PANEL EVERTZ AESIMP-12F",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM03-EFM",
+   "name": "IMP XLR Panel Evertz AESIMP-6F6M",
+   "catalogue": "IMP XLR PANEL EVERTZ AESIMP-6F6M",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM03-EM",
+   "name": "IMP XLR Panel Evertz AESIMP-12M",
+   "catalogue": "IMP XLR PANEL EVERTZ AESIMP-12M",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM04-1-EF",
+   "name": "IMP BNC Panel Evertz AESIMP-12F",
+   "catalogue": "IMP BNC PANEL EVERTZ AESIMP-12F",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM04-1-EFM",
+   "name": "IMP BNC Panel Evertz AESIMP-6F6M",
+   "catalogue": "IMP BNC PANEL EVERTZ AESIMP-6F6M",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM04-1-EM",
+   "name": "IMP BNC Panel Evertz AESIMP-12M",
+   "catalogue": "IMP BNC PANEL EVERTZ AESIMP-12M",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM06-1",
+   "name": "IMP Ident Extrusion 12",
+   "catalogue": "IMP IDENT EXTRUSION 12",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM06-2",
+   "name": "IMP Ident Cover 12",
+   "catalogue": "IMP IDENT COVER 12",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM08",
+   "name": "IMP End Bracket",
+   "catalogue": "IMP END BRACKET",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM09",
+   "name": "IMP Rack Wing",
+   "catalogue": "IMP RACK WING",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM12",
+   "name": "IMP End Bracket",
+   "catalogue": "IMP END BRACKET",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM13",
+   "name": "IMP Rack Wing",
+   "catalogue": "IMP RACK WING",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM16",
+   "name": "IMP12 Front Panel 2 Rack Units",
+   "catalogue": "IMP12 Front Panel 2 Rack Units",
+   "rohs": true,
+   "shop": "Metal Shop / IMP / FRONT",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM20",
+   "name": "IMP Panel 20BNC/TB3",
+   "catalogue": "IMP PANEL 20BNC/TB3",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM23",
+   "name": "IMP20A Rear Panel 2 RU",
+   "catalogue": "IMP20A REAR PANEL 2 RU",
+   "rohs": true,
+   "shop": "Metal Shop / IMP / REAR",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM24",
+   "name": "IMP Panel Spacer 0.230OD x 0.084ID",
+   "catalogue": "IMP PANEL SPACER 0.230OD x 0.084ID",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  },
+  {
+   "part": "IMPM25",
+   "name": "IMP Panel Spacer 0.247OD x 0.114ID",
+   "catalogue": "IMP PANEL SPACER 0.247OD x 0.114ID",
+   "rohs": true,
+   "shop": "Metal Shop / IMP",
+   "product": "IMP series (shared)"
+  }
+ ]
+}
