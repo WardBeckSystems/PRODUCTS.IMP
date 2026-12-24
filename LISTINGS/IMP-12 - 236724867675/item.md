@@ -16,6 +16,13 @@ _WBS Ward-Beck IMP-12 Impedance Transformer Panel, 12x XLR Female to BNC, 1RU_
 |---|---|---|
 | 2026|59-12-14 | 79.95 USD | LIVE |
 | 2026|59-12-14 | 114.98 CAD | LIVE |
+| 2026|59-12-15 | 115.34 CAD | LIVE |
+| 2026|59-12-16 | 115.32 CAD | LIVE |
+| 2026|59-12-17 | 115.79 CAD | LIVE |
+| 2026|59-12-18 | 115.46 CAD | LIVE |
+| 2026|59-12-19 | 115.38 CAD | LIVE |
+| 2026|59-12-22 | 114.91 CAD | LIVE |
+| 2026|59-12-23 | 114.71 CAD | LIVE |
 
 ## Description
 

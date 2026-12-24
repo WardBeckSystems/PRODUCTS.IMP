@@ -16,6 +16,13 @@ _Ward-Beck IMP-12, IMP-12A Impedance Transformer 1RU Panels (BNC to XLR M-F)_
 |---|---|---|
 | 2026|59-12-14 | 140.00 USD | LIVE |
 | 2026|59-12-14 | 201.35 CAD | LIVE |
+| 2026|59-12-15 | 201.96 CAD | LIVE |
+| 2026|59-12-16 | 201.94 CAD | LIVE |
+| 2026|59-12-17 | 202.76 CAD | LIVE |
+| 2026|59-12-18 | 202.17 CAD | LIVE |
+| 2026|59-12-19 | 202.03 CAD | LIVE |
+| 2026|59-12-22 | 201.22 CAD | LIVE |
+| 2026|59-12-23 | 200.87 CAD | LIVE |
 
 ## Description
 

@@ -1,4 +1,4 @@
-# IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987
+# IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987
 
 **LIVE** · US $149.99 · 2026|59-12-14 · Franklin, Tennessee, US
 
@@ -18,6 +18,13 @@ _Ward-Beck IMP20A 20-Channel 110/75 Ohm Impedance Transformer Panel CG0173C_
 | 2026|59-12-14 | 27.00 USD | LIVE |
 | 2026|59-12-14 | 149.99 USD | LIVE |
 | 2026|59-12-14 | 215.72 CAD | LIVE |
+| 2026|59-12-15 | 216.38 CAD | LIVE |
+| 2026|59-12-16 | 216.35 CAD | LIVE |
+| 2026|59-12-17 | 217.23 CAD | LIVE |
+| 2026|59-12-18 | 216.60 CAD | LIVE |
+| 2026|59-12-19 | 216.45 CAD | LIVE |
+| 2026|59-12-22 | 215.58 CAD | LIVE |
+| 2026|59-12-23 | 215.21 CAD | LIVE |
 
 ## Description
 
@@ -107,13 +114,13 @@ STEP 3
 
 Message us today to get started.
 
-![IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 01.jpg](<137946666987 - 01.jpg>)
-![IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 02.jpg](<137946666987 - 02.jpg>)
-![IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 03.jpg](<137946666987 - 03.jpg>)
-![IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 04.jpg](<137946666987 - 04.jpg>)
-![IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 05.jpg](<137946666987 - 05.jpg>)
-![IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 06.jpg](<137946666987 - 06.jpg>)
-![IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 07.jpg](<137946666987 - 07.jpg>)
-![IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 08.jpg](<137946666987 - 08.jpg>)
-![IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 09.jpg](<137946666987 - 09.jpg>)
-![IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 10.jpg](<137946666987 - 10.jpg>)
+![IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 01.jpg](<137946666987 - 01.jpg>)
+![IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 02.jpg](<137946666987 - 02.jpg>)
+![IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 03.jpg](<137946666987 - 03.jpg>)
+![IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 04.jpg](<137946666987 - 04.jpg>)
+![IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 05.jpg](<137946666987 - 05.jpg>)
+![IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 06.jpg](<137946666987 - 06.jpg>)
+![IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 07.jpg](<137946666987 - 07.jpg>)
+![IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 08.jpg](<137946666987 - 08.jpg>)
+![IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 09.jpg](<137946666987 - 09.jpg>)
+![IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 10.jpg](<137946666987 - 10.jpg>)

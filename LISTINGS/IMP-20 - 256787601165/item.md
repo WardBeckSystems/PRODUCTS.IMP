@@ -16,6 +16,13 @@ _WBS Ward-Beck IMP-20 Impedance Transformer Panel 20 Screw Terminals to BNC 1 RU
 |---|---|---|
 | 2026|59-12-14 | 144.88 CAD | LIVE |
 | 2026|59-12-14 | 154.99 USD | LIVE |
+| 2026|59-12-15 | 145.33 CAD | LIVE |
+| 2026|59-12-16 | 145.31 CAD | LIVE |
+| 2026|59-12-17 | 145.90 CAD | LIVE |
+| 2026|59-12-18 | 145.48 CAD | LIVE |
+| 2026|59-12-19 | 145.38 CAD | LIVE |
+| 2026|59-12-22 | 222.77 CAD | LIVE |
+| 2026|59-12-23 | 222.38 CAD | LIVE |
 
 ## Description
 

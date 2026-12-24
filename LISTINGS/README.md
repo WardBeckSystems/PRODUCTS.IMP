@@ -2,6 +2,15 @@
 
 22 times Ward-Beck gear of this repo came up for sale (eBay, Reverb, Facebook Marketplace), newest first. Pictures are the sellers' photos at full size, named `<item id> - NN` in a folder `<first model> - <item id>`. Dates read year|years since 1967. Collected by 2027/tools/grow-repo, merged by Filtered Growth.
 
+## IMP-12 - IMP12 Impedance Transformer Panel 12 XLR Female to - 177133852862
+
+**SOLD** · $70.00 · 2026|59-12-14 · Poolesville, Maryland, US · [details](<IMP-12 - 177133852862/item.md>)
+
+<a href="IMP-12%20-%20177133852862/177133852862%20-%2001.jpg"><img src="IMP-12%20-%20177133852862/177133852862%20-%2001.jpg" width="200" alt="IMP-12 - IMP12 Impedance Transformer Panel 12 XLR Female to - 177133852862 - 01.jpg"></a>
+<a href="IMP-12%20-%20177133852862/177133852862%20-%2002.jpg"><img src="IMP-12%20-%20177133852862/177133852862%20-%2002.jpg" width="200" alt="IMP-12 - IMP12 Impedance Transformer Panel 12 XLR Female to - 177133852862 - 02.jpg"></a>
+<a href="IMP-12%20-%20177133852862/177133852862%20-%2003.jpg"><img src="IMP-12%20-%20177133852862/177133852862%20-%2003.jpg" width="200" alt="IMP-12 - IMP12 Impedance Transformer Panel 12 XLR Female to - 177133852862 - 03.jpg"></a>
+
+
 ## IMP-12 - Impedance Transformer Panel, 12x XLR Female to BNC - 236724867675
 
 **LIVE** · US $79.95or Best Offer · 2026|59-12-14 · Rocklin, California, US · [details](<IMP-12 - 236724867675/item.md>)
@@ -25,15 +34,6 @@ _and 1 more in [IMP-12 - Impedance Transformer Panel, 12x XLR Female to BNC - 23
 <a href="IMP-12%20-%20177359584494/177359584494%20-%2005.jpg"><img src="IMP-12%20-%20177359584494/177359584494%20-%2005.jpg" width="200" alt="IMP-12+IMP-12A - A Impedance Transformer 1RU Panels (BNC to XLR M-F - 177359584494 - 05.jpg"></a>
 <a href="IMP-12%20-%20177359584494/177359584494%20-%2006.jpg"><img src="IMP-12%20-%20177359584494/177359584494%20-%2006.jpg" width="200" alt="IMP-12+IMP-12A - A Impedance Transformer 1RU Panels (BNC to XLR M-F - 177359584494 - 06.jpg"></a>
 _and 6 more in [IMP-12+IMP-12A - A Impedance Transformer 1RU Panels (BNC to XLR M-F - 177359584494](<IMP-12 - 177359584494/>)_
-
-## IMP-12+IMP12 - IMP12 Impedance Transformer Panel 12 XLR Female to - 177133852862
-
-**SOLD** · $70.00 · 2026|59-12-14 · Poolesville, Maryland, US · [details](<IMP-12 - 177133852862/item.md>)
-
-<a href="IMP-12%20-%20177133852862/177133852862%20-%2001.jpg"><img src="IMP-12%20-%20177133852862/177133852862%20-%2001.jpg" width="200" alt="IMP-12+IMP12 - IMP12 Impedance Transformer Panel 12 XLR Female to - 177133852862 - 01.jpg"></a>
-<a href="IMP-12%20-%20177133852862/177133852862%20-%2002.jpg"><img src="IMP-12%20-%20177133852862/177133852862%20-%2002.jpg" width="200" alt="IMP-12+IMP12 - IMP12 Impedance Transformer Panel 12 XLR Female to - 177133852862 - 02.jpg"></a>
-<a href="IMP-12%20-%20177133852862/177133852862%20-%2003.jpg"><img src="IMP-12%20-%20177133852862/177133852862%20-%2003.jpg" width="200" alt="IMP-12+IMP12 - IMP12 Impedance Transformer Panel 12 XLR Female to - 177133852862 - 03.jpg"></a>
-
 
 ## IMP-12A - 327352220986
 
@@ -67,29 +67,29 @@ _and 7 more in [IMP-12A - 327352220986](<IMP-12A - 327352220986/>)_
 <a href="IMP-20%20-%20256787601165/256787601165%20-%2006.jpg"><img src="IMP-20%20-%20256787601165/256787601165%20-%2006.jpg" width="200" alt="IMP-20 - Impedance Transformer Panel 20 Screw Terminals to - 256787601165 - 06.jpg"></a>
 _and 2 more in [IMP-20 - Impedance Transformer Panel 20 Screw Terminals to - 256787601165](<IMP-20 - 256787601165/>)_
 
-## IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447
+## IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447
 
 **LIVE** · US $149.99 · 2026|59-12-14 · Franklin, Tennessee, US · [details](<IMP-20A - 117532136447/item.md>)
 
-<a href="IMP-20A%20-%20117532136447/117532136447%20-%2001.jpg"><img src="IMP-20A%20-%20117532136447/117532136447%20-%2001.jpg" width="200" alt="IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447 - 01.jpg"></a>
-<a href="IMP-20A%20-%20117532136447/117532136447%20-%2002.jpg"><img src="IMP-20A%20-%20117532136447/117532136447%20-%2002.jpg" width="200" alt="IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447 - 02.jpg"></a>
-<a href="IMP-20A%20-%20117532136447/117532136447%20-%2003.jpg"><img src="IMP-20A%20-%20117532136447/117532136447%20-%2003.jpg" width="200" alt="IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447 - 03.jpg"></a>
-<a href="IMP-20A%20-%20117532136447/117532136447%20-%2004.jpg"><img src="IMP-20A%20-%20117532136447/117532136447%20-%2004.jpg" width="200" alt="IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447 - 04.jpg"></a>
-<a href="IMP-20A%20-%20117532136447/117532136447%20-%2005.jpg"><img src="IMP-20A%20-%20117532136447/117532136447%20-%2005.jpg" width="200" alt="IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447 - 05.jpg"></a>
-<a href="IMP-20A%20-%20117532136447/117532136447%20-%2006.jpg"><img src="IMP-20A%20-%20117532136447/117532136447%20-%2006.jpg" width="200" alt="IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447 - 06.jpg"></a>
-_and 4 more in [IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447](<IMP-20A - 117532136447/>)_
+<a href="IMP-20A%20-%20117532136447/117532136447%20-%2001.jpg"><img src="IMP-20A%20-%20117532136447/117532136447%20-%2001.jpg" width="200" alt="IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447 - 01.jpg"></a>
+<a href="IMP-20A%20-%20117532136447/117532136447%20-%2002.jpg"><img src="IMP-20A%20-%20117532136447/117532136447%20-%2002.jpg" width="200" alt="IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447 - 02.jpg"></a>
+<a href="IMP-20A%20-%20117532136447/117532136447%20-%2003.jpg"><img src="IMP-20A%20-%20117532136447/117532136447%20-%2003.jpg" width="200" alt="IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447 - 03.jpg"></a>
+<a href="IMP-20A%20-%20117532136447/117532136447%20-%2004.jpg"><img src="IMP-20A%20-%20117532136447/117532136447%20-%2004.jpg" width="200" alt="IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447 - 04.jpg"></a>
+<a href="IMP-20A%20-%20117532136447/117532136447%20-%2005.jpg"><img src="IMP-20A%20-%20117532136447/117532136447%20-%2005.jpg" width="200" alt="IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447 - 05.jpg"></a>
+<a href="IMP-20A%20-%20117532136447/117532136447%20-%2006.jpg"><img src="IMP-20A%20-%20117532136447/117532136447%20-%2006.jpg" width="200" alt="IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447 - 06.jpg"></a>
+_and 4 more in [IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 117532136447](<IMP-20A - 117532136447/>)_
 
-## IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987
+## IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987
 
 **LIVE** · US $149.99 · 2026|59-12-14 · Franklin, Tennessee, US · [details](<IMP-20A - 137946666987/item.md>)
 
-<a href="IMP-20A%20-%20137946666987/137946666987%20-%2001.jpg"><img src="IMP-20A%20-%20137946666987/137946666987%20-%2001.jpg" width="200" alt="IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 01.jpg"></a>
-<a href="IMP-20A%20-%20137946666987/137946666987%20-%2002.jpg"><img src="IMP-20A%20-%20137946666987/137946666987%20-%2002.jpg" width="200" alt="IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 02.jpg"></a>
-<a href="IMP-20A%20-%20137946666987/137946666987%20-%2003.jpg"><img src="IMP-20A%20-%20137946666987/137946666987%20-%2003.jpg" width="200" alt="IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 03.jpg"></a>
-<a href="IMP-20A%20-%20137946666987/137946666987%20-%2004.jpg"><img src="IMP-20A%20-%20137946666987/137946666987%20-%2004.jpg" width="200" alt="IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 04.jpg"></a>
-<a href="IMP-20A%20-%20137946666987/137946666987%20-%2005.jpg"><img src="IMP-20A%20-%20137946666987/137946666987%20-%2005.jpg" width="200" alt="IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 05.jpg"></a>
-<a href="IMP-20A%20-%20137946666987/137946666987%20-%2006.jpg"><img src="IMP-20A%20-%20137946666987/137946666987%20-%2006.jpg" width="200" alt="IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 06.jpg"></a>
-_and 4 more in [IMP-20A+IMP20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987](<IMP-20A - 137946666987/>)_
+<a href="IMP-20A%20-%20137946666987/137946666987%20-%2001.jpg"><img src="IMP-20A%20-%20137946666987/137946666987%20-%2001.jpg" width="200" alt="IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 01.jpg"></a>
+<a href="IMP-20A%20-%20137946666987/137946666987%20-%2002.jpg"><img src="IMP-20A%20-%20137946666987/137946666987%20-%2002.jpg" width="200" alt="IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 02.jpg"></a>
+<a href="IMP-20A%20-%20137946666987/137946666987%20-%2003.jpg"><img src="IMP-20A%20-%20137946666987/137946666987%20-%2003.jpg" width="200" alt="IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 03.jpg"></a>
+<a href="IMP-20A%20-%20137946666987/137946666987%20-%2004.jpg"><img src="IMP-20A%20-%20137946666987/137946666987%20-%2004.jpg" width="200" alt="IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 04.jpg"></a>
+<a href="IMP-20A%20-%20137946666987/137946666987%20-%2005.jpg"><img src="IMP-20A%20-%20137946666987/137946666987%20-%2005.jpg" width="200" alt="IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 05.jpg"></a>
+<a href="IMP-20A%20-%20137946666987/137946666987%20-%2006.jpg"><img src="IMP-20A%20-%20137946666987/137946666987%20-%2006.jpg" width="200" alt="IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987 - 06.jpg"></a>
+_and 4 more in [IMP-20A - IMP20A 20-Channel 110 75 Ohm Impedance Transformer - 137946666987](<IMP-20A - 137946666987/>)_
 
 ## IMP-20 - Impedance Transformer Panel BNC to 20 Screw Termin - 206767598686
 

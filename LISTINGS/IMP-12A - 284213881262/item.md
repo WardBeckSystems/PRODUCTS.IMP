@@ -16,6 +16,14 @@ _WBS IMP-12A Ward Beck Impedance Transformer panel 12xLR Male to BNC 1RU_
 |---|---|---|
 | 2026|59-12-14 | 160.00 USD | LIVE |
 | 2026|59-12-14 | 230.11 CAD | LIVE |
+| 2026|59-12-15 | 230.82 CAD | LIVE |
+| 2026|59-12-16 | 230.78 CAD | LIVE |
+| 2026|59-12-17 | 231.73 CAD | LIVE |
+| 2026|59-12-18 | 231.06 CAD | LIVE |
+| 2026|59-12-19 | 230.90 CAD | LIVE |
+| 2026|59-12-22 | 229.97 CAD | LIVE |
+| 2026|59-12-23 | 160.00 USD | ENDED |
+| 2026|59-12-23 | 229.57 CAD | LIVE |
 
 ## Description
 
